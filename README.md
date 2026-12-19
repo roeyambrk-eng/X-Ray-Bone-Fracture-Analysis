@@ -1,3 +1,4 @@
+
 # X-Ray Bone Fracture Analysis
 
 A web-based decision-support prototype that detects suspected bone fractures in X-ray images using YOLO11n, and keeps a physician in control of the final decision.
@@ -6,6 +7,9 @@ Educational prototype only.
 Live application: https://x-ray-bone-fracture-analysis-xu3cwzv7rioxczd8iutcdx.streamlit.app/
 
 Full project report (PDF):[project report](projeProject_Report.pdf)
+
+# Application interface
+![Application interface](Interface.png)
 
 # About the project
 
