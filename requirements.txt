@@ -1,0 +1,6 @@
+streamlit
+ultralytics-opencv-headless
+pillow
+pillow-heif
+numpy
+plotly
