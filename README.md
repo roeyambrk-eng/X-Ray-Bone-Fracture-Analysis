@@ -6,7 +6,7 @@ A web-based decision-support prototype that detects suspected bone fractures in 
 Educational prototype only. 
 Live application: https://x-ray-bone-fracture-analysis-xu3cwzv7rioxczd8iutcdx.streamlit.app/
 
-Full project report (PDF):[project report](projeProject_Report.pdf)
+Full project report (PDF):[project report](Project_Report.pdf)
 
 # Application interface
 ![Application interface](Interface.png)
